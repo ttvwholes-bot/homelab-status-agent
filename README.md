@@ -1,8 +1,10 @@
 # homelab-status-agent
 
+Made by [Pixel Agent Office](https://pixel-agent-office.pages.dev): pixel art offices and live dashboards for AI agents and bots.
+
 A tiny agent that sends a heartbeat from an Ubuntu box (CPU, RAM, NVIDIA GPU load and memory, installed Ollama models) to your own dashboard server every 15 seconds. Python, installer and systemd unit included. 43 tests.
 
-> **Support this project:** if it saves you time, [buy me a coffee on Ko-fi](https://ko-fi.com/wholescode). Need a custom bot, data logger or dashboard? [Hire me on Fiverr](https://www.fiverr.com/wholescode/build-a-live-pixel-art-office-dashboard-for-your-ai-agents-or-bots).
+> **Support this project:** if it saves you time, [buy me a coffee on Ko-fi](https://ko-fi.com/wholescode). Need a custom bot, data logger or dashboard? See [our website](https://pixel-agent-office.pages.dev) or [hire me on Fiverr](https://www.fiverr.com/wholescode/build-a-live-pixel-art-office-dashboard-for-your-ai-agents-or-bots).
 
 ```
 POST http://MAIN_PC:8790/api/heartbeat
