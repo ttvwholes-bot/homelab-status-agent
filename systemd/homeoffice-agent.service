@@ -1,0 +1,16 @@
+[Unit]
+Description=Home Office status agent (heartbeat to your main PC every 15 s)
+Documentation=file://%h/.local/lib/homeoffice/README.md
+# Never give up restarting, however often it fails.
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+EnvironmentFile=-%h/.config/homeoffice/agent.env
+ExecStart=/usr/bin/python3 %h/.local/lib/homeoffice/homeoffice_agent.py
+Restart=always
+RestartSec=5
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target

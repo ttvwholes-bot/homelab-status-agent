@@ -1,0 +1,11 @@
+[Unit]
+Description=Home Office status agent, every 15 s (timer mode; the service mode is the default)
+
+[Timer]
+OnActiveSec=1s
+OnUnitActiveSec=15s
+AccuracySec=1s
+Unit=homeoffice-agent-once.service
+
+[Install]
+WantedBy=timers.target
