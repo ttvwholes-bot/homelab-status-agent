@@ -29,7 +29,7 @@ Content-Type: application/json
 
 ```bash
 sudo apt install python3-psutil          # CPU/RAM (only needs doing once)
-./install.sh --host <SERVER_IP>         # main PC's LAN IP or name; prompts for the token
+bash install.sh --host <SERVER_IP>         # main PC's LAN IP or name; prompts for the token
 ```
 
 Options: `--port N` (default 8790), `--token-stdin` (pipe the token in),
@@ -87,7 +87,7 @@ That beats a timer here because:
 - **Never dies:** every error is caught inside the loop; if Python itself
   crashes, systemd restarts it in 5 s.
 
-Timer mode is still included (`./install.sh --timer`):
+Timer mode is still included (`bash install.sh --timer`):
 `homeoffice-agent.timer` uses `OnUnitActiveSec=15s` and `AccuracySec=1s`
 (the default accuracy is 1 minute, which would break the 15 s cadence) and
 runs `homeoffice-agent-once.service` (`--once`, oneshot).
