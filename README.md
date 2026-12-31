@@ -1,10 +1,10 @@
 # homelab-status-agent
 
-Made by [Pixel Agent Office](https://pixel-agent-office.pages.dev): pixel art offices and live dashboards for AI agents and bots.
+Made by [wholescode](https://wholescode.pages.dev): pixel art offices and live dashboards for AI agents and bots.
 
 A tiny agent that sends a heartbeat from an Ubuntu box (CPU, RAM, NVIDIA GPU load and memory, installed Ollama models) to your own dashboard server every 15 seconds. Python, installer and systemd unit included. 43 tests.
 
-> **Support this project:** if it saves you time, [buy me a coffee on Ko-fi](https://ko-fi.com/wholescode). Need a custom bot, data logger or dashboard? See [our website](https://pixel-agent-office.pages.dev) or [hire me on Fiverr](https://www.fiverr.com/wholescode/build-a-live-pixel-art-office-dashboard-for-your-ai-agents-or-bots).
+> **Support this project:** if it saves you time, [buy me a coffee on Ko-fi](https://ko-fi.com/wholescode). Need a custom bot, data logger or dashboard? See [our website](https://wholescode.pages.dev) or [hire me on Fiverr](https://www.fiverr.com/wholescode/build-a-live-pixel-art-office-dashboard-for-your-ai-agents-or-bots).
 
 ```
 POST http://MAIN_PC:8790/api/heartbeat
@@ -80,7 +80,7 @@ through DNS. Use your main PC's LAN IP (or add it to `/etc/hosts`).
 clock (it subtracts the time each cycle took), so the cadence stays at 15 s.
 
 That beats a timer here because:
-- **Backoff:** when your main PC is down it waits 15, 30, 60 … up to 300 s,
+- **Backoff:** when your main PC is down it waits 15, 30, 60 â€¦ up to 300 s,
   then snaps back to 15 s on the first success. A timer would hammer every 15 s.
 - **Accurate CPU %:** psutil measures CPU between two readings; a long-running
   process always has the previous reading. A fresh process every 15 s has to
